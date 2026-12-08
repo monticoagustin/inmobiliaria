@@ -9,7 +9,7 @@ Es un piloto: además del recorrido, el entregable es un proceso repetible y med
 - Deploy: push o merge a `main` → `.github/workflows/publicar-en-teskel.yml` → `teskel.online/recorridos/` (Space `spc_02ae51f4db5a45b3a6c013388fe16504`, secreto `SPACEFAST_TOKEN`). Solo se publica el visor, `assets/` y `properties/`; nunca `input/`, `blender/` ni `docs/`.
 
 ## Reglas
-- Castellano rioplatense y explicaciones simples.
+- English and simple explanations.
 - Ramas por fase y PR al cerrar cada una. **Merge a main = publicar en vivo:** solo con el OK del usuario.
 - La precisión manda sobre la estética. Respetar las cotas (±2 cm). Lo que no surja de planos ni fotos se anota en `docs/supuestos-<propiedad>.md`.
 - Las fotos mandan en las terminaciones; los planos, en la geometría.
